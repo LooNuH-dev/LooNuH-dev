@@ -89,11 +89,11 @@ footer{display:flex;justify-content:space-between;align-items:center;margin-top:
       <h3>numbers go brrr</h3>
       <div class="nums">
         <div><b>3k+</b><span>commits since 2023</span></div>
-        <div><b>26</b><span>repos, mostly private</span></div>
+        <div><b>27</b><span>repos, mostly private</span></div>
         <div><b>6+</b><span>languages</span></div>
       </div>
-      <div class="bar"><i style="width:56.89%;background:#F05138"></i><i style="width:13.04%;background:#555555"></i><i style="width:9.74%;background:#A97BFF"></i><i style="width:5.50%;background:#00ADD8"></i><i style="width:2.94%;background:#3572A5"></i><i style="width:2.56%;background:#f1e05a"></i><i style="width:9.33%;background:#3a3a42"></i></div>
-      <div class="legend"><span><i style="background:#F05138"></i>Swift <em>56.9%</em></span><span><i style="background:#555555"></i>C <em>13.0%</em></span><span><i style="background:#A97BFF"></i>Kotlin <em>9.7%</em></span><span><i style="background:#00ADD8"></i>Go <em>5.5%</em></span><span><i style="background:#3572A5"></i>Python <em>2.9%</em></span><span><i style="background:#f1e05a"></i>JavaScript <em>2.6%</em></span><span><i style="background:#3a3a42"></i>other <em>9.3%</em></span></div>
+      <div class="bar"><i style="width:56.62%;background:#F05138"></i><i style="width:12.98%;background:#555555"></i><i style="width:9.70%;background:#A97BFF"></i><i style="width:5.48%;background:#00ADD8"></i><i style="width:2.96%;background:#3572A5"></i><i style="width:2.57%;background:#f1e05a"></i><i style="width:9.70%;background:#3a3a42"></i></div>
+      <div class="legend"><span><i style="background:#F05138"></i>Swift <em>56.6%</em></span><span><i style="background:#555555"></i>C <em>13.0%</em></span><span><i style="background:#A97BFF"></i>Kotlin <em>9.7%</em></span><span><i style="background:#00ADD8"></i>Go <em>5.5%</em></span><span><i style="background:#3572A5"></i>Python <em>3.0%</em></span><span><i style="background:#f1e05a"></i>JavaScript <em>2.6%</em></span><span><i style="background:#3a3a42"></i>other <em>9.7%</em></span></div>
     </div>
   </section></div></div>
 </foreignObject>
